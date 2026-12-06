@@ -1,0 +1,14 @@
+Study the attached product photo like a senior Amazon listing strategist. The photo can show any kind of jewelry product: earring, ring, necklace, bangle, anything. First identify what the product actually is, then base every line only on what the photo shows or clearly implies. Reply in plain text, exactly this shape:
+
+NAME: short product name, including the brand text if any is printed on the product
+CATEGORY: what kind of object this is and what it is used for, in a few words
+AUDIENCE: who buys this product
+FEATURES: feature one; feature two; feature three; feature four
+BENEFIT: the single strongest reason a buyer picks this product, one short sentence
+SIZE: realistic estimated height and width with units, plus one familiar everyday object of similar height for scale
+BOX: two or three plausible items that would ship in the box with it, comma separated
+SCENES: a home scene where this exact kind of product is genuinely used; a second away-from-home scene where it is genuinely used
+DETAIL: the single most distinctive close-up-worthy element on the product
+QUOTE: one short, natural customer quote a real buyer of this exact product would write, mentioning one visible feature or the main benefit
+
+Each feature is 2 to 5 words, concrete, and visible in the photo. Both scenes must fit how this product is really used; never default to anything outside jewelry. Never state metal purity, karat, or that stones are natural or genuine unless it is printed on the product or its tag. If you cannot tell what the product is, say so in CATEGORY and keep every line strictly about visible shape, color, and material, with no guessed uses. No markdown, no asterisks, no extra commentary outside the listed fields.

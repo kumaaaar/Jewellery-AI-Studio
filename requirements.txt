@@ -1,0 +1,6 @@
+streamlit>=1.40
+requests>=2.31
+pillow>=10.0
+openpyxl>=3.1
+python-dotenv>=1.0
+pytest>=8.0     # only for the tests

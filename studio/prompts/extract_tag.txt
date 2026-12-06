@@ -1,0 +1,3 @@
+Read the printed text on this jewellery photo (tag, card or label). Reply with ONE JSON object and nothing else, with exactly these keys:
+{"category": "earring|ring|necklace|pendant|bracelet|bangle|waistbelt|other", "gross_weight_g": number or null, "net_weight_g": number or null, "stone_weight_g": number or null, "purity": "text printed on the photo or null", "supplier": "printed brand or supplier or null", "printed_text": "all text you can read, one line"}
+Only use numbers that are actually printed on the photo. Never estimate a weight. Use null when something is not printed.
